@@ -37,12 +37,12 @@ Add a third, unrestricted general search when useful, to find discussions that w
 - r/Accounting, r/Auditing, r/InternalAudit, r/Finance, r/CFA, r/FinancialCareers, r/Bookkeeping, r/tax
 - Search inside the community first, then widen to the whole site. Do not start from site-wide hot posts only.
 
-### 3a. Big Four focus (added 2026-11-30; one issue every two days)
+### 3a. Big Four focus (added 2026-11-30; one issue every three days — changed from every two days on 2026-11-30)
 
 - Firms: PwC, Deloitte, EY, KPMG — collectively Big 4 / Big Four.
 - Priority communities: r/Big4, r/Accounting, r/Auditing, r/InternalAudit, plus r/Finance and r/FinancialCareers.
 - Keywords: Big 4, Big Four, PwC, Deloitte, EY, KPMG, combined with audit, internal audit, busy season, layoffs, salary, promotion, partner, AI audit, audit quality, independence, rotation.
-- Take only hot questions and discussions from the last two days (high upvotes, many replies, or sustained discussion over several days). Older posts are background only, never the current topic.
+- Take only hot questions and discussions from the last three days (high upvotes, many replies, or sustained discussion over several days). Older posts are background only, never the current topic.
 - Pick one topic per issue that has not been written about before (check the sent list and the Big Four log), and write it as a 500–1200 character Zhihu answer: deepen it with the audit philosophy framework (without copying its order), and close with a management insight and an actionable recommendation. Forum comments are leads only; laws and standards must be verified separately on the day, with no invented figures or article numbers and no wholesale copying of answers.
 
 ### 4. Preferred Quora topics
